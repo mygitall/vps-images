@@ -1,0 +1,20 @@
+# 敏感信息
+.env
+install/install.lock
+
+# 上传/运行时文件
+uploads/
+*.zip
+
+# 备份/临时
+.DS_Store
+*.bak
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# 宝塔面板文件
+.user.ini
